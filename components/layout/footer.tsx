@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/container";
 import { siteData } from "@/data/siteData";
 
@@ -8,11 +10,44 @@ export function Footer() {
       <Container className="py-12">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <p className="text-xl font-semibold text-brand-navy">{siteData.brand.name}</p>
-            <p className="mt-3 max-w-sm text-sm leading-6 text-slate-600">
-              Supporting Sri Lankan students with local and international education
-              pathways through practical, transparent guidance.
-            </p>
+            <div className="flex items-center">
+              <Image
+                src="/images/globallogo.png"
+                alt={`${siteData.brand.name} logo`}
+                width={104}
+                height={104}
+                className="h-24 w-24 object-contain"
+              />
+            </div>
+            <div className="mt-5 space-y-2 text-sm text-slate-600">
+              <p className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-brand-blue" />
+                <a
+                  href={`tel:${siteData.contact.phone.replace(/\s+/g, "")}`}
+                  className="hover:text-brand-blue"
+                >
+                  {siteData.contact.phone}
+                </a>
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-brand-blue" />
+                <a href={`mailto:${siteData.contact.email}`} className="hover:text-brand-blue">
+                  {siteData.contact.email}
+                </a>
+              </p>
+              <p className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 text-brand-blue" />
+                <span>{siteData.contact.address}</span>
+              </p>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(siteData.contact.address)}`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex rounded-full bg-brand-blue px-4 py-2 text-xs font-semibold text-white transition hover:bg-brand-navy"
+              >
+                Open in Google Maps
+              </a>
+            </div>
           </div>
 
           <div>
@@ -42,7 +77,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-10 pt-6 text-sm text-slate-500">
-          © {new Date().getFullYear()} {siteData.brand.name}. All rights reserved.
+          (c) {new Date().getFullYear()} {siteData.brand.name}. All rights reserved.
         </div>
       </Container>
     </footer>

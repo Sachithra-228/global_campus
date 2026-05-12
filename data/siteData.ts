@@ -1,6 +1,6 @@
 export const siteData = {
   brand: {
-    name: "Lanka Pathways",
+    name: "G-Tec Global Campus",
     tagline: "Future Ready Education Guidance"
   },
   navLinks: [
@@ -209,11 +209,11 @@ export const siteData = {
     }
   ],
   contact: {
-    phone: "+94 XX XXX XXXX",
-    email: "info@lankapathways.lk",
-    address: "No. XX, Main Road, Colombo, Sri Lanka",
+    phone: "+94 777 881 808",
+    email: "info@globalcampus.lk",
+    address: "No. 21 Kaduwela Rd, Malabe",
     mapEmbed:
-      "https://www.google.com/maps?q=Colombo%20Sri%20Lanka&output=embed"
+      "https://www.google.com/maps?q=No.%2021%20Kaduwela%20Rd%2C%20Malabe&output=embed"
   },
   footer: {
     quickLinks: [
