@@ -43,7 +43,7 @@ export function Footer() {
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(siteData.contact.address)}`}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex rounded-full bg-brand-blue px-4 py-2 text-xs font-semibold text-white transition hover:bg-brand-navy"
+                className="inline-flex rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-navy"
               >
                 Open in Google Maps
               </a>

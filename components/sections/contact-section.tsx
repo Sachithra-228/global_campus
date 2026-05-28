@@ -72,7 +72,7 @@ export function ContactSection() {
               </label>
               <button
                 type="button"
-                className="mt-2 w-fit rounded-full bg-brand-blue px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-navy"
+                className="mt-2 w-fit rounded-full bg-brand-blue px-7 py-3.5 text-base font-semibold text-white transition hover:bg-brand-navy"
               >
                 Send Inquiry
               </button>

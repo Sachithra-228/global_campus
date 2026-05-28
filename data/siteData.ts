@@ -18,34 +18,34 @@ export const siteData = {
     primaryCta: { label: "Apply Now", href: "#contact" },
     secondaryCta: { label: "Contact Us", href: "#contact" },
     slides: [
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=80",
-      "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1800&q=80",
-      "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1800&q=80",
+      "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1800&q=80",
+      "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1800&q=80",
       "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1800&q=80",
-      "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1800&q=80"
+      "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1800&q=80",
+      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1800&q=80"
     ],
     image:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1400&q=80"
   },
   sectionImages: {
     stats:
       "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=80",
     services:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1400&q=80",
     courses:
-      "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1400&q=80",
-    whyChoose:
-      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80",
-    testimonials:
       "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80",
+    whyChoose:
+      "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1400&q=80",
+    testimonials:
+      "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1400&q=80",
     contact:
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
   },
   stats: [
-    { label: "Countries", value: "07+", icon: "globe-2" },
-    { label: "Universities", value: "150+", icon: "university" },
-    { label: "Courses", value: "500+", icon: "book-open-check" },
-    { label: "Students Guided", value: "4,000+", icon: "users" }
+    { label: "Countries", value: "100+", icon: "globe-2" },
+    { label: "Universities", value: "500+", icon: "university" },
+    { label: "Courses", value: "5,000+", icon: "book-open-check" },
+    { label: "Students Guided", value: "1,000+", icon: "users" }
   ],
   about: {
     title: "Sri Lanka-Based Guidance With a Global Outlook",
@@ -57,7 +57,7 @@ export const siteData = {
       "Ongoing support before departure and after enrollment"
     ],
     image:
-      "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1400&q=80"
   },
   services: [
     {
@@ -99,6 +99,13 @@ export const siteData = {
   ],
   countries: [
     {
+      name: "USA",
+      summary: "World-leading universities and strong career opportunities.",
+      image:
+        "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1200&q=80",
+      flag: "https://flagcdn.com/w80/us.png"
+    },
+    {
       name: "UK",
       summary: "Top-ranked universities and diverse programs.",
       image:
@@ -132,6 +139,13 @@ export const siteData = {
       image:
         "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
       flag: "https://flagcdn.com/w80/de.png"
+    },
+    {
+      name: "Malta",
+      summary: "A growing European destination with English-taught programs.",
+      image:
+        "https://images.unsplash.com/photo-1505764706515-aa95265c5abc?auto=format&fit=crop&w=1200&q=80",
+      flag: "https://flagcdn.com/w80/mt.png"
     },
     {
       name: "Dubai",

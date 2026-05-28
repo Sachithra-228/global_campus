@@ -6,11 +6,21 @@ import { Reveal } from "@/components/animations/reveal";
 import { Container } from "@/components/container";
 import { siteData } from "@/data/siteData";
 
+const fallbackHeroImage =
+  "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1800&q=80";
+
 export function HeroSection() {
-  const heroSlides = siteData.hero.slides ?? [siteData.hero.image];
+  const heroSlides =
+    siteData.hero?.slides && siteData.hero.slides.length > 0
+      ? siteData.hero.slides
+      : [siteData.hero?.image ?? fallbackHeroImage];
   const [activeSlide, setActiveSlide] = useState(0);
 
   useEffect(() => {
+    if (heroSlides.length <= 1) {
+      return;
+    }
+
     const interval = window.setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % heroSlides.length);
     }, 4200);
@@ -39,23 +49,24 @@ export function HeroSection() {
               Sri Lanka to Global Classrooms
             </p>
             <h1 className="text-4xl font-bold leading-tight text-white md:text-6xl">
-              {siteData.hero.headline}
+              {siteData.hero?.headline ?? "Start Your Study Abroad Journey"}
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-blue-50 md:text-xl">
-              {siteData.hero.description}
+              {siteData.hero?.description ??
+                "We help Sri Lankan students choose the right academic pathway and apply confidently."}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
-                href={siteData.hero.primaryCta.href}
-                className="rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-navy transition hover:-translate-y-0.5 hover:bg-yellow-300"
+                href={siteData.hero?.primaryCta?.href ?? "#contact"}
+                className="rounded-full bg-brand-gold px-8 py-3.5 text-base font-bold text-brand-navy transition hover:-translate-y-0.5 hover:bg-yellow-300"
               >
-                {siteData.hero.primaryCta.label}
+                {siteData.hero?.primaryCta?.label ?? "Apply Now"}
               </Link>
               <Link
-                href={siteData.hero.secondaryCta.href}
-                className="rounded-full border border-white px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/15"
+                href={siteData.hero?.secondaryCta?.href ?? "#contact"}
+                className="rounded-full border border-white px-8 py-3.5 text-base font-semibold text-white transition hover:bg-white/15"
               >
-                {siteData.hero.secondaryCta.label}
+                {siteData.hero?.secondaryCta?.label ?? "Contact Us"}
               </Link>
             </div>
           </Reveal>
